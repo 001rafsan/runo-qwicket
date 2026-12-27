@@ -2,6 +2,9 @@
 const BIG = { Y: 'YORK', B: 'BOUNCE', G: 'GOOD', F: 'FULL', S: 'SLOW', D: 'BLOCK', V: 'DRIVE', P: 'PULL', W: 'SWEEP', L: 'LOFT' };
 const SUB = { Y: 'ইয়র্কার', B: 'বাউন্সার', G: 'গুড লেংথ', F: 'ফুল টস', S: 'স্লোয়ার', D: 'ডিফেন্স', V: 'ড্রাইভ', P: 'পুল', W: 'সুইপ', L: 'লফট' };
 export default {
+  // the menu's mood (vibe.js) and the game's own place (public/home)
+  vibe: { name: 'qwicket', motif: 'dust', start: 'মাঠে নামো', line: 'বিকেলের মাঠ, শেষ ওভারের খেলা', vars: { hot: '#ffd02a', ink: '#231800', r: '8px', skew: '-8deg', track: '-.02em' }, keys: [['Enter', 'শুরু'], ['← →', 'কতজন'], ['Esc', 'মেনু']] },
+  home: { bg: '#07070a', ember: '#ffd98a', glow: [1, 0.7, 0.2], core: [1, 0.95, 0.7] },
   key: 'qwicket', tag: 'QWICKET', top: 'CARD CRICKET', piece: 'তাস',
   trick: [.16, .55],
   showcase: [['r', 'Y'], ['o', 'B'], ['g', 'V'], ['y', 'F'], ['p', 'L'], ['b', 'D'], ['r', 'P'], ['y', 'W'], ['g', 'G'], ['x', 'back']],
